@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-red: #8B1A1A;
+  --brand-red-dark: #6B1414;
+  --brand-red-light: #C92B2B;
+  --brand-amber: #F5A500;
+  --brand-amber-dark: #D97706;
+  --brand-charcoal: #1A1A1A;
+  --brand-offwhite: #F5F5F3;
+  --brand-steel: #6B7280;
+  --brand-border: #E2E2DC;
+
+  --font-oswald: 'Oswald', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--brand-offwhite);
+    color: var(--brand-charcoal);
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-oswald);
+    font-weight: 600;
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer utilities {
+  /* Reduced motion fallback */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  .panel-slide-right {
+    animation: slideInRight 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .panel-slide-right-out {
+    animation: slideOutRight 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .panel-slide-up {
+    animation: slideInUp 0.32s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  .panel-slide-up-out {
+    animation: slideOutDown 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to   { transform: translateX(0); }
+}
+
+@keyframes slideOutRight {
+  from { transform: translateX(0); }
+  to   { transform: translateX(100%); }
+}
+
+@keyframes slideInUp {
+  from { transform: translateY(100%); }
+  to   { transform: translateY(0); }
+}
+
+@keyframes slideOutDown {
+  from { transform: translateY(0); }
+  to   { transform: translateY(100%); }
+}
+
+/* Carousel drag cursor */
+.embla__container {
+  cursor: grab;
+}
+.embla__container:active {
+  cursor: grabbing;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--brand-border);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--brand-red);
+  border-radius: 3px;
+}
