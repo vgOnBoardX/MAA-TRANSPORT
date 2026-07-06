@@ -6,7 +6,7 @@ const WHATSAPP_NUMBER = "919903538451";
 const WHATSAPP_MSG    = encodeURIComponent(
   "Hello! I'm interested in hiring construction equipment from Maa Transports. Please share availability and rates."
 );
-const ADDRESS = "Your City, State, India — [Add full address]";
+const ADDRESS = "Salt Lake, Kolkata, West Bengal, India";
 
 export function Footer() {
   return (

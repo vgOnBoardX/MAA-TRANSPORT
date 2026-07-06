@@ -13,7 +13,8 @@ export type VehicleGroup =
   | "Earthmoving & Loading"
   | "Compaction"
   | "Hauling & Transport"
-  | "Paving";
+  | "Paving"
+  | "Utility & Towing";
 
 export type VehicleCategory = {
   id: string;
@@ -183,6 +184,56 @@ export const vehicles: VehicleCategory[] = [
     coverImage: "/vehicles/vibratory-roller/cover.jpg",
     variants: [],
   },
+  {
+    id: "baby-tandem",
+    name: "Baby Tandem Roller",
+    group: "Compaction",
+    shortTag: "Light compaction",
+    description:
+      "Compact dual-drum tandem roller ideal for light compaction tasks, tight spaces, and finishing work on small road patches.",
+    coverImage: "/vehicles/baby-tandem/cover.jpg",
+    variants: [],
+  },
+  {
+    id: "ptr",
+    name: "PTR (Pneumatic Tyre Roller)",
+    group: "Compaction",
+    shortTag: "Tyre compaction",
+    description:
+      "Pneumatic tyre roller delivers uniform kneading compaction on asphalt and granular layers for smooth, dense surfaces.",
+    coverImage: "/vehicles/ptr/cover.jpg",
+    variants: [],
+  },
+  {
+    id: "tractor",
+    name: "Tractor",
+    group: "Utility & Towing",
+    shortTag: "Utility & towing",
+    description:
+      "Versatile farm and construction tractor for towing, grading, and general site utility work across varied terrain.",
+    coverImage: "/vehicles/tractor/cover.jpg",
+    variants: [],
+  },
+  {
+    id: "motor-grader",
+    name: "Motor Grader",
+    group: "Earthmoving & Loading",
+    shortTag: "Grading & levelling",
+    description:
+      "Heavy motor grader for fine grading, levelling, and shaping of road sub-base and earthworks to precise tolerances.",
+    coverImage: "/vehicles/motor-grader/cover.jpg",
+    variants: [],
+  },
+  {
+    id: "road-milling",
+    name: "Road Milling Machine",
+    group: "Paving",
+    shortTag: "Cold planing",
+    description:
+      "Cold milling machine removes old asphalt surface layers for road rehabilitation and re-paving, with conveyor discharge.",
+    coverImage: "/vehicles/road-milling/cover.jpg",
+    variants: [],
+  },
 ];
 
 // All unique groups for filter chips
@@ -191,4 +242,5 @@ export const vehicleGroups: VehicleGroup[] = [
   "Compaction",
   "Hauling & Transport",
   "Paving",
+  "Utility & Towing",
 ];

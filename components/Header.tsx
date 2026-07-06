@@ -26,18 +26,19 @@ export function Header() {
       className={cn(
         "sticky top-0 z-30 w-full transition-all duration-200",
         scrolled
-          ? "bg-white/95 backdrop-blur-md border-b border-brand-border shadow-sm"
-          : "bg-white border-b border-brand-border"
+          ? "backdrop-blur-md border-b border-brand-border shadow-sm"
+          : "border-b border-brand-border"
       )}
+      style={{ backgroundColor: "#D0D2D4" }}
     >
-      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4">
         {/* Logo + brand name */}
         <a
           href="/"
           className="flex items-center gap-3 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-amber rounded"
           aria-label="MAA Transport — Home"
         >
-          <div className="relative w-10 h-10 flex-none">
+          <div className="relative w-14 h-14 flex-none">
             <Image
               src="/logo.png"
               alt="MAA Transport logo"
