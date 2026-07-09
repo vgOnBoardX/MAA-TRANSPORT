@@ -28,6 +28,52 @@ export type VehicleCategory = {
 
 export const vehicles: VehicleCategory[] = [
   {
+    id: "trailer",
+    name: "Trailer",
+    group: "Hauling & Transport",
+    shortTag: "2 types available",
+    description:
+      "Heavy-duty trailers for transporting oversized and heavyweight machinery, equipment, and materials — available on rental or contractual basis.",
+    coverImage: "/vehicles/trailer/trailer-01.jpg",
+    variants: [
+      {
+        id: "trailer-lowboy",
+        label: "Lowboy / Flatbed Trailer",
+        image: "/vehicles/trailer/trailer-01.jpg",
+        note: "Heavy equipment transport",
+      },
+      {
+        id: "trailer-skeletal",
+        label: "Skeletal Flatbed Trailer",
+        image: "/vehicles/trailer/trailer-02.jpg",
+        note: "Container & cargo transport",
+      },
+    ],
+  },
+  {
+    id: "self-loading-mixer",
+    name: "Self-Loading Mixer",
+    group: "Hauling & Transport",
+    shortTag: "2 variants available",
+    description:
+      "Self-loading concrete mixer that batches, mixes, and discharges concrete on-site — no batching plant needed. Ideal for remote and fast-paced construction projects.",
+    coverImage: "/vehicles/self-loading-mixer/slm-01.png",
+    variants: [
+      {
+        id: "slm-schwing",
+        label: "Schwing Stetter SBE 2.1",
+        image: "/vehicles/self-loading-mixer/slm-01.png",
+        note: "2.1 m³ drum capacity",
+      },
+      {
+        id: "slm-site",
+        label: "Site-Ready Mixer",
+        image: "/vehicles/self-loading-mixer/slm-02.png",
+        note: "Heavy-duty site use",
+      },
+    ],
+  },
+  {
     id: "dumper",
     name: "Dumper",
     group: "Hauling & Transport",

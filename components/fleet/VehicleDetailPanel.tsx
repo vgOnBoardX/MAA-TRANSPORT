@@ -7,9 +7,8 @@ import { VehicleCategory } from "@/lib/vehicles-data";
 import { VehicleCarousel, CarouselSlide } from "./VehicleCarousel";
 import { cn } from "@/lib/utils";
 
-// ⚠️  PLACEHOLDER — replace with real MAA Transport phone number before going live
-const PHONE_NUMBER = "+91XXXXXXXXXX";
-const WHATSAPP_NUMBER = "91XXXXXXXXXX"; // no + prefix for wa.me
+const PHONE_NUMBER = "+919903538451";
+const WHATSAPP_NUMBER = "919903538451"; // no + prefix for wa.me
 
 interface VehicleDetailPanelProps {
   vehicle: VehicleCategory | null;
